@@ -1,0 +1,18 @@
+{
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^22.2.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.5",
+    "@cucumber/cucumber": "^12.1.0",
+    "@cypress/webpack-preprocessor": "^7.0.0",
+    "@shelex/cypress-allure-plugin": "^2.41.2",
+    "@types/node": "^24.3.0",
+    "allure-cypress": "^3.3.3",
+    "cypress": "^14.5.4",
+    "dotenv": "^17.2.1",
+    "ts-loader": "^9.5.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "tesseract.js": "^6.0.1"
+  }
+}

@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3494","User attempts login with <scenario> credentials (example #2)","","Fri Aug 15 21:27:39 NZST 2025","passed","Fri Aug 15 21:27:43 NZST 2025","","Login functionality","",""
+"","4739","User searches for a product and views the results","","Fri Aug 15 21:27:44 NZST 2025","passed","Fri Aug 15 21:27:49 NZST 2025","","Product Search Functionality","",""
+"","9005","User adds multiple products to cart and verifies cart details","","Fri Aug 15 21:27:21 NZST 2025","failed","Fri Aug 15 21:27:30 NZST 2025","","Add Products to Cart","",""
+"","6618","User attempts login with <scenario> credentials (example #1)","","Fri Aug 15 21:27:32 NZST 2025","passed","Fri Aug 15 21:27:39 NZST 2025","","Login functionality","",""

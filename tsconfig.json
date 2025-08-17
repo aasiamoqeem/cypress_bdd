@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+      "target": "ES6",                  // modern JS target
+      "module": "Node16",             // required for Node imports in cypress.config.ts
+      "moduleResolution": "node16",       // resolves node_modules imports
+      "esModuleInterop": true,          // allows default import syntax from CommonJS modules
+      "allowJs": true,                  // if you have any JS files
+      "strict": true,                   // optional but recommended
+      "types": ["cypress", "node"],     // Cypress and Node types
+      "sourceMap": true
+    },
+    "include": ["**/*.ts"]
+  }
+  
